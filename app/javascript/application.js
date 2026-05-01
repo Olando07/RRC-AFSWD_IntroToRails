@@ -2,7 +2,7 @@
 import "@hotwired/turbo-rails"
 import "controllers"
 
-document.addEventListener('DOMContentLoaded', () => {
+document.addEventListener('turbo:load', () => {
     const searchInput = document.getElementById('pokemon-search');
     const searchResults = document.getElementById('search-results');
     let debounceTimer;

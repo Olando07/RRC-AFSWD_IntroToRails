@@ -1,5 +1,7 @@
-<div class="container pokemon-card-container">
-    <div class="pokemon-header has-text-centered">
+<div class="container pokemon-card-container is-marginless">
+    <%= link_to '← Back to all pokemons', root_path, class: 'button back-button is-small is-light' %>
+    
+    <div class="pokemon-header">
         <h2 class="is-size-4">
             <%= @pokemon.name %>
         </h2>

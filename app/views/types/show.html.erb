@@ -1,4 +1,5 @@
-<div class="container types-show-container">
+<div class="container types-show-container is-marginless">
+    <%= link_to '← Back to types', types_path, class: 'button back-button is-small is-light' %>
     <div class="type-header">
         <h1 class="is-size-4">
             <%= @type.name%> Type
@@ -6,7 +7,7 @@
         <h2 class="is-size-5">Pokemon with this type:</h2>
     </div>
 
-    <div id="map" data-lat="<%= @type.latitude %>" data-lon="<%= @type.longitude %>" data-name="<%= @type.name %>" data-location="<%= @type.location_name %>" style="height: 400px; width: 100%; margin-top: 20px;">
+    <div id="map" data-lat="<%= @type.latitude %>" data-lon="<%= @type.longitude %>" data-name="<%= @type.name %>" data-location="<%= @type.location_name %>" style="height: 400px; width: 100%; padding-top: 20px;">
     </div>
 
     <script>
@@ -31,7 +32,7 @@
         });
     </script>
 
-    <div class="grid is-col-min-15 mx-4 type-div">
+    <div class="grid is-col-min-15 px-4 type-div">
         <% if @type.pokemons.any? %>
         <% @type.pokemons.each do |pokemon| %>
         <div class="cell type-element has-text-centered">
@@ -40,7 +41,7 @@
         </div>
         <% end %>
         <% else %>
-        <div class="has-text-centered is-size-4 my-6">
+        <div class="has-text-centered is-size-4 py-6">
             Unfortunately, there are no pokemons with this type😢
         </div>
         <% end %>
